@@ -1,5 +1,7 @@
 # RiftGram Web
 
+![RiftGram Web Preview](assets/preview.webp)
+
 Landing page for **RiftGram** built with Next.js 16, React 19, Three.js / React Three Fiber, GSAP, and Lenis.
 
 ## Features
